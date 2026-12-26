@@ -1,5 +1,5 @@
 # HIGH / LOW
-A simple console gambling game developed by Malcolm in C++.
+A simple console gambling game developed by Malcolm Trude in C++, and ported to Linux (and theoretically, other systems) by Tony Groves.
 
 Made and tested with visual studio 2026 community edition (Windows) and `vim` + `g++` (Ubuntu-based Linux).
 <img width="301" height="182" alt="image" src="https://github.com/user-attachments/assets/defa73a0-2680-4085-a798-0984ee0196a8" />
